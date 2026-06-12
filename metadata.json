@@ -1,0 +1,6 @@
+{
+  "name": "GoMath",
+  "description": "Platform pembelajaran Matematika Diskrit interaktif dengan visualisasi modern khas Gojek-style.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
